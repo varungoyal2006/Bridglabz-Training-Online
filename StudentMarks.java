@@ -1,0 +1,40 @@
+
+public class StudentMarks {
+    public static void main(String[] args) {
+
+        int[][] marks = {
+            {80, 70, 90},
+            {60, 80, 70},
+            {100, 90, 80}
+        };
+
+        for (int i = 0; i < 3; i++) {
+
+            int sum = 0;
+
+            for (int j = 0; j < 3; j++) {
+                sum += marks[i][j];
+            }
+
+            double avg = (double) sum / 3;
+
+            System.out.printf("Student %d Avg: %.2f%n",
+                              i + 1, avg);
+        }
+
+
+        for (int j = 0; j < 3; j++) {
+
+            int sum = 0;
+
+            for (int i = 0; i < 3; i++) {
+                sum += marks[i][j];
+            }
+
+            double avg = (double) sum / 3;
+
+            System.out.printf("Subject %d Avg: %.2f%n",
+                              j + 1, avg);
+        }
+    }
+}
